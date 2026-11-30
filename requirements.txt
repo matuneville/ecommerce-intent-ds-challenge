@@ -1,0 +1,6 @@
+duckdb>=1.0.0
+pandas>=2.0.0
+numpy>=1.26.0
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nbconvert>=7.0.0

@@ -1,0 +1,28 @@
+erDiagram
+    direction LR
+
+    Persona {
+        int id PK
+        varchar nombre
+        varchar dni
+        date fecha_nacimiento
+        int id_padre FK
+        varchar sexo
+    }
+
+    Tarjeta {
+        varchar nro_tarjeta PK
+        int id_titular FK
+        date Fecha_vencimiento
+    }
+
+    Compra {
+        varchar nro_tarjeta FK
+        varchar rubro
+        date fecha_compra
+        double monto
+    }
+
+    Persona |o--o{ Persona : "id_padre -> id (progenitor)"
+    Persona ||--o{ Tarjeta : "id -> id_titular (posee)"
+    Tarjeta ||--o{ Compra : "nro_tarjeta (registra)"

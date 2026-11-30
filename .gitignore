@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated mock database (reproducible via src/generate_mock_db.py)
+data/*.duckdb
+data/*.duckdb.wal
+
+# OS
+.DS_Store
